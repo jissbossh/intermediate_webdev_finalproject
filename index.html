@@ -1,4 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-  <rect width="100" height="100" fill="#28a745" rx="20"/>
-  <text x="50" y="70" font-size="60" text-anchor="middle" fill="white" font-family="Arial">%</text>
-</svg>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO: Meta descripción -->
+    <meta name="description" content="Calculadora de Tasa de Interés simple, rápida y precisa para tus proyectos financieros.">
+    <!-- SEO: Título -->
+    <title>Calculadora de Tasa de Interés</title>
+    <!-- Favicon en formato SVG referenciado como archivo -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <!-- Referencia al CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- SEO: Etiqueta H1 -->
+        <h1>Calculadora de Tasa de Interés</h1>
+        
+        <div class="form-group">
+            <label for="principal">Capital Principal:</label>
+            <input type="number" id="principal" placeholder="Ej: 1000">
+        </div>
+        
+        <div class="form-group">
+            <label for="rate">Tasa de Interés Anual (%):</label>
+            <input type="number" id="rate" placeholder="Ej: 5">
+        </div>
+        
+        <div class="form-group">
+            <label for="time">Tiempo (Años):</label>
+            <input type="number" id="time" placeholder="Ej: 2">
+        </div>
+        
+        <button id="calculateBtn">Calcular Interés</button>
+        
+        <h2 id="result">Interés: 0.00</h2>
+    </div>
+
+    <!-- Referencia al archivo JavaScript dentro de src/ -->
+    <script src="./src/script.js"></script>
+</body>
+</html>
